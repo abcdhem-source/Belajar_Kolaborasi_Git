@@ -2,4 +2,4 @@ Belajar Git Source Control
 
 Nama Lengkap Kamu : Dhimas Fadhil Nurwahid
 
-Saya senang belajar Git Source Control di Gamelab Indonesia (dari branch main)
+Saya senang belajar Git Source Control di Gamelab Indonesia 
